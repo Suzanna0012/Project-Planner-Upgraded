@@ -20,7 +20,7 @@ SJ Project Planner is an intelligent project management tool that bridges the ga
 | --- | --- |
 | Frontend | React.js (Hooks, Functional Components) |
 | Styling | Tailwind CSS |
-| Intelligence | Gemini 2.5 Flash via API |
+| Intelligence | Azure Open AI |
 | Icons | Lucide React |
 | Animation | Tailwind Animate / CSS Transitions |
 
@@ -50,7 +50,7 @@ cp .env.example .env
 Then set your Gemini key in `.env`:
 
 ```bash
-VITE_GEMINI_API_KEY=your_gemini_api_key_here
+AZURE_API_KEY=your_azure_api_key_here
 ```
 
 The real `.env` file is ignored by Git so secrets are not committed. Restart the development server after changing environment variables.
@@ -104,5 +104,3 @@ This project uses a Vite frontend environment variable, so the key is no longer 
 - Analyze: The AI Agent processes the goal through a structured system prompt.
 - Generate: The agent returns a JSON object containing titles, descriptions, and time estimates.
 - Execute: The user reviews and adds the generated plan to the tracking dashboard.
-
-Note: This project was developed as a hackathon entry to demonstrate the power of agentic workflows in productivity software.
